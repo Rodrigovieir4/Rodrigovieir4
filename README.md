@@ -1,72 +1,106 @@
-<h1 align="center">👋 Olá, eu sou o Rodrigo Vieira!</h1>
+<p align="center"><a href="https://github.com/Rodrigovieir4/rodrigovieir4/blob/main/README.en.md"><img src="./assets/hero/toggle-pt.svg" width="340" alt="Idioma: português (selecionado). Clique para ler em inglês"></a></p>
 
-<h3 align="center">Desenvolvedor Full Stack | Java · Python · TypeScript · React · Node/NestJS</h3>
+<p align="center"><img src="./assets/hero/title-pt.svg" alt="Oi, eu sou o Rodrigo! Dev Full Stack em São Paulo, Brasil"></p>
+
+<p align="center"><img src="./assets/banner.gif" width="765" alt="Eu programando à noite num quarto em pixel art, com vista para a Ponte Estaiada"></p>
+
+<p align="center"><picture><source media="(max-width: 768px)" srcset="./assets/hero/typing-pt-m.svg"><img src="./assets/hero/typing-pt.svg" alt="Transformo ideias em produtos no ar · Clientes no Brasil, Portugal e Irlanda · Inglês avançado (C1) para times globais · MBA em Engenharia de Software pela USP · Formado em ADS e cursando Engenharia de Software na FIAP"></picture></p>
 
 <p align="center">
-  💻 Desenvolvedor Full Stack na <b>DBC Software</b>, atuando em projetos internacionais (Europa) <br>
-  🚀 Construo aplicações web e mobile completas — do back-end à interface <br>
-  🎓 MBA em Engenharia de Software (USP/Esalq) · Graduado em Análise e Desenvolvimento de Sistemas <br>
-  🌍 Inglês avançado · Sempre aprendendo e evoluindo
+  <a href="https://www.linkedin.com/in/rodrigovieir4/"><img src="./assets/hero/btn-linkedin.svg" width="160" alt="LinkedIn"></a> <a href="mailto:contato.rodrigovsousa@gmail.com"><img src="./assets/hero/btn-email.svg" width="160" alt="E-mail"></a> <a href="https://rodrigovsousa.dev"><img src="./assets/hero/btn-portfolio-pt.svg" width="160" alt="Portfólio"></a> <a href="https://wa.me/5511970421998"><img src="./assets/hero/btn-whatsapp.svg" width="160" alt="WhatsApp"></a>
 </p>
 
----
+<br>
 
-### 💼 Experiência & Foco Atual
+<p align="center"><picture><source media="(max-width: 768px)" srcset="./assets/sections/h-about-pt-m.svg"><img src="./assets/sections/h-about-pt.svg" alt="Sobre mim"></picture></p>
 
-- 🏢 Atuo como **Desenvolvedor Full Stack na DBC Software**, participando de projetos para clientes internacionais na **Europa**.
-- 📱 Desenvolvi o **Esplêndido**, um aplicativo para agendamento de limpezas e serviços domésticos.
-- 🔧 Trabalho com todo o ciclo de desenvolvimento: back-end, front-end, banco de dados e integrações via API REST.
-- 📚 Cursando **MBA em Engenharia de Software (USP/Esalq)** para aprofundar boas práticas e arquitetura.
+<p align="center"><img src="./assets/about/avatar-pt.gif" width="180" alt="Eu em pixel art num pedestal, girando e acenando como numa tela de seleção de personagem">&nbsp;<picture><source media="(max-width: 768px)" srcset="./assets/sections/sheet-pt-m.svg"><img src="./assets/sections/sheet-pt.svg" alt="Sobre mim"></picture></p>
 
----
+<p align="center">Sou desenvolvedor Full Stack e cuido do produto inteiro: banco de dados, API, web, app e deploy, e continuo cuidando depois que ele vai pro ar. Já entreguei projetos em produção para clientes no Brasil e na Europa. Uso IA no dia a dia, mas arquitetura, code review e o que vai pra produção passam por mim.</p>
 
-### 🛠️ Tecnologias & Ferramentas:
+<br>
 
-<div align="center">
+<p align="center"><picture><source media="(max-width: 768px)" srcset="./assets/sections/h-stack-pt-m.svg"><img src="./assets/sections/h-stack-pt.svg" alt="Stack"></picture></p>
 
-  ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-  ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-  ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-  ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-  ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-  ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-  ![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vue.js&logoColor=4FC08D)
-  ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-  ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-  ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-  ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-  ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-  ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-  ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white)
-  ![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
-  ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-  ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-  ![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-  ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-  ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+<p align="center"><picture><source media="(max-width: 768px)" srcset="./assets/sections/stack-pt-m.svg"><img src="./assets/sections/stack-pt.svg" alt="Stack"></picture></p>
 
-</div>
+<br>
 
----
+<p align="center"><picture><source media="(max-width: 768px)" srcset="./assets/sections/h-projects-pt-m.svg"><img src="./assets/sections/h-projects-pt.svg" alt="Projetos"></picture></p>
 
-### 🚀 Projetos em Destaque
+<p align="center">A maioria dos repositórios é privada, porque são produtos de clientes. Clique na capa para ver cada um no ar.</p>
 
-| Projeto | Descrição | Tecnologias |
-| --- | --- | --- |
-| [**XADRAMA**](https://github.com/Rodrigovieir4/XADRAMA) | Jogo de tabuleiro que une a simplicidade da Dama com a tática do Xadrez | TypeScript |
-| [**API E-commerce**](https://github.com/Rodrigovieir4/API-e-commerce) | API completa de e-commerce com autenticação e carrinho de compras | Python · Flask |
-| [**Gerenciador de Tarefas**](https://github.com/Rodrigovieir4/Gereciador-de-tarefas-Java-) | Aplicação para gerenciamento de tarefas | Java |
-| [**Meu Portfólio**](https://github.com/Rodrigovieir4/meu-portfolio) | Site pessoal com meus projetos e trajetória | HTML · CSS |
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://cs2cortex.com/watch"><img src="./assets/projects/cover-cortex.png" width="380" alt="CS2 Cortex"></a>
+<h3>🎯 CS2 Cortex</h3>
+<details><summary>Stacks</summary>
+<p><code>TypeScript</code> <code>Next.js</code> <code>WebGPU</code> <code>Elysia</code> <code>React</code> <code>Bun</code> <code>PostgreSQL</code> <code>Clerk</code> <code>Cloudflare Workers</code> <code>PixiJS</code> <code>Konva</code> <code>Tailwind</code> <code>Radix UI</code> <code>Docker</code> <code>Vercel</code> <code>GitHub Actions</code> <code>Playwright</code> <code>Turborepo</code></p>
+</details>
+<p><a href="https://cs2cortex.com/watch">cs2cortex.com ↗</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://memoreba.com.br/"><img src="./assets/projects/cover-memoreba.png" width="380" alt="Memoreba"></a>
+<h3>🧠 Memoreba</h3>
+<details><summary>Stacks</summary>
+<p><code>Next.js</code> <code>Supabase</code> <code>Cloudflare Workers</code> <code>Playwright</code> <code>TypeScript</code> <code>React</code> <code>PostgreSQL</code> <code>Expo</code> <code>React Native</code> <code>Tiptap</code> <code>Yjs</code> <code>Stripe</code> <code>Resend</code> <code>Vitest</code> <code>Jest</code> <code>Tailwind</code> <code>Radix UI</code> <code>Turborepo</code> <code>Bun</code></p>
+</details>
+<p><a href="https://memoreba.com.br/">memoreba.com.br ↗</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://esplendidoapp.com"><img src="./assets/projects/cover-esplendido.png" width="380" alt="Esplêndido"></a>
+<h3>🧹 Esplêndido</h3>
+<details><summary>Stacks</summary>
+<p><code>NestJS</code> <code>Flutter</code> <code>Next.js</code> <code>Stripe Connect</code> <code>TypeScript</code> <code>Dart</code> <code>PostgreSQL</code> <code>TypeORM</code> <code>Firebase</code> <code>Riverpod</code> <code>Google Maps</code> <code>AWS App Runner</code> <code>AWS S3</code> <code>Docker</code> <code>Swagger</code> <code>JWT</code> <code>Resend</code> <code>Jest</code> <code>Playwright</code> <code>GitHub Actions</code></p>
+</details>
+<p><a href="https://esplendidoapp.com">esplendidoapp.com ↗</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.dbstore.com.br"><img src="./assets/projects/cover-dbstore.png" width="380" alt="DB Store"></a>
+<h3>🎟️ DB Store</h3>
+<details><summary>Stacks</summary>
+<p><code>Next.js</code> <code>Supabase</code> <code>Pix (EFI)</code> <code>Trigger.dev</code> <code>TypeScript</code> <code>React</code> <code>PostgreSQL</code> <code>Three.js</code> <code>Tiptap</code> <code>Recharts</code> <code>Tailwind</code> <code>shadcn/ui</code> <code>Vercel</code> <code>Playwright</code> <code>Vitest</code> <code>GitHub Actions</code> <code>Turborepo</code> <code>pnpm</code></p>
+</details>
+<p><a href="https://www.dbstore.com.br">dbstore.com.br ↗</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://dbcsoftware.pt"><img src="./assets/projects/cover-dbc.png" width="380" alt="DBC Software"></a>
+<h3>🤖 DBC Software</h3>
+<details><summary>Stacks</summary>
+<p><code>Next.js</code> <code>AI SDK</code> <code>Elysia</code> <code>Bun</code> <code>TypeScript</code> <code>React</code> <code>Three.js</code> <code>GSAP</code> <code>Motion</code> <code>Lenis</code> <code>PostgreSQL</code> <code>Supabase</code> <code>Stripe</code> <code>React Flow</code> <code>shadcn/ui</code> <code>Tailwind</code> <code>Docker</code> <code>GitHub Actions</code> <code>Turborepo</code></p>
+</details>
+<p><a href="https://dbcsoftware.pt">dbcsoftware.pt ↗</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.elosrealestate.pt"><img src="./assets/projects/cover-elos.png" width="380" alt="ELOS Real Estate"></a>
+<h3>🏡 ELOS Real Estate</h3>
+<details><summary>Stacks</summary>
+<p><code>Next.js</code> <code>Supabase</code> <code>PostgreSQL</code> <code>MapLibre</code> <code>TypeScript</code> <code>React</code> <code>PGlite</code> <code>Nodemailer</code> <code>Vitest</code> <code>Playwright</code> <code>Testing Library</code> <code>Lighthouse</code> <code>Docker</code> <code>GitHub Actions</code> <code>Turborepo</code> <code>pnpm</code> <code>Bun</code> <code>Tailwind</code> <code>shadcn/ui</code></p>
+</details>
+<p><a href="https://www.elosrealestate.pt">elosrealestate.pt ↗</a></p>
+</td>
+</tr>
+</table>
 
----
+<br>
 
-### 🌐 Vamos se conectar?
+<p align="center"><picture><source media="(max-width: 768px)" srcset="./assets/sections/h-work-pt-m.svg"><img src="./assets/sections/h-work-pt.svg" alt="Como eu trabalho"></picture></p>
+
+<p align="center"><picture><source media="(max-width: 768px)" srcset="./assets/sections/work-pt-m.svg"><img src="./assets/sections/work-pt.svg" alt="Como eu trabalho"></picture></p>
+
+<br>
+
+<p align="center"><img src="./assets/closing/robot.gif" width="152" alt="O robô T3ST liga, acena tchau e desliga"></p>
+
+<p align="center"><img src="./assets/sections/thanks-pt.svg" alt="Valeu pela visita!"></p>
+
+<p align="center">Aberto a novas oportunidades. É só chamar em um dos botões abaixo.</p>
 
 <p align="center">
-
-  [![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=for-the-badge&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/rodrigovieir4/)
-  [![Gmail](https://img.shields.io/badge/-Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contato.rodrigovsousa@gmail.com)
-  [![Portfólio](https://img.shields.io/badge/-Portfólio-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://portfolio-rodrigo-vieira.netlify.app)
-  [![Instagram](https://img.shields.io/badge/-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/rodrigo.vieir4/)
-
+  <a href="https://www.linkedin.com/in/rodrigovieir4/"><img src="./assets/hero/btn-linkedin.svg" width="160" alt="LinkedIn"></a> <a href="mailto:contato.rodrigovsousa@gmail.com"><img src="./assets/hero/btn-email.svg" width="160" alt="E-mail"></a> <a href="https://rodrigovsousa.dev"><img src="./assets/hero/btn-portfolio-pt.svg" width="160" alt="Portfólio"></a> <a href="https://wa.me/5511970421998"><img src="./assets/hero/btn-whatsapp.svg" width="160" alt="WhatsApp"></a>
 </p>
